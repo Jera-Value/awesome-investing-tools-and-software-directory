@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Studying Stocks",
+    "url": "https://studyingstocks.com/",
+    "categories": [
+      "Valuation Models",
+      "Financials",
+      "Scores",
+      "Portfolio"
+    ],
+    "summary": "Fundamental analysis of US-listed stocks: 8 years of trailing twelve month financials built from SEC filings, charts, a quality score and a discounted cash flow fair value, plus portfolio tracking."
   }
 ]
