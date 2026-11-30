@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -421,6 +421,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) — CME FedWatch is the widely used CME Group tool for tracking market-implied probabilities of Federal Reserve target-rate outcomes for upcoming FOMC meetings, derived from 30-Day Fed Funds futures. It is strongest for… ([research profile](https://www.findmymoat.com/tools/cme-fedwatch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=cme-fedwatch))
 - [Earnings Hub](https://earningshub.com) — Earnings Hub is a web and mobile earnings-season workspace for calendars, call access, transcripts, AI summaries, filing summaries, alerts, estimates, and watchlist monitoring. It is useful when your workflow starts… ([research profile](https://www.findmymoat.com/tools/earnings-hub?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=earnings-hub))
 - [Earnings Whispers](https://www.earningswhispers.com) — Earnings Whispers is an earnings-event research site built around whisper expectations, earnings calendars, sentiment, grades, options context, and post-earnings drift signals. It serves as a setup and expectations tool… ([research profile](https://www.findmymoat.com/tools/earnings-whispers?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=earnings-whispers))
+- [Economic Machine Dashboard](https://economicmachine.ca/welcome?src=findmymoat) — Reads 105 economies on three clocks (the short-term cycle, the long-term debt cycle and the big cycle) from official data, with a free page for each economy. Every month it freezes its reading for ten large economies…
 - [EMMA](https://emma.msrb.org/) — EMMA is the official public transparency platform for the U.S. municipal-securities market. It brings together disseminated trade prices, offering documents, continuing disclosures, credit ratings, issuer information,… ([research profile](https://www.findmymoat.com/tools/emma?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=emma))
 - [European Central Bank (ECB) — Statistics & Data](https://www.ecb.europa.eu) — European Central Bank Statistics & Data is the official ECB source for euro-area statistics, policy rates, FX reference rates, yield curves, inflation, macro indicators, downloads, and SDMX API access. It is useful when… ([research profile](https://www.findmymoat.com/tools/european-central-bank-ecb-statistics-data?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=european-central-bank-ecb-statistics-data))
 - [FinancialJuice](https://www.financialjuice.com/) — FinancialJuice is a live market news and squawk service for traders who need fast audio headlines, real-time text updates, macro calendar context, and market-moving event alerts across equities, rates, FX, commodities,… ([research profile](https://www.findmymoat.com/tools/financialjuice?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=financialjuice))

@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Economic Machine Dashboard",
+    "url": "https://economicmachine.ca/welcome?src=findmymoat",
+    "categories": [
+      "Macro Data",
+      "Data Visualizations",
+      "Education"
+    ],
+    "summary": "Reads 105 economies on three clocks (the short-term cycle, the long-term debt cycle and the big cycle) from official data, with a free page for each economy. Every month it freezes its reading for ten large economies and later scores it in public against the official figures, right or wrong."
   }
 ]
