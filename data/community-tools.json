@@ -8,5 +8,18 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Position Tracker",
+    "url": "https://positiontracker.trading",
+    "categories": [
+      "Portfolio",
+      "Options",
+      "Broker Connectors",
+      "Regulatory Filings Monitoring",
+      "US Government Trades",
+      "Wash Sale Detection"
+    ],
+    "summary": "Read-only stock & options portfolio tracker (Plaid/SnapTrade) with concentration guardrails, AI briefings, free SEC EDGAR & Congress hubs, and wash-sale checker. Options ~15m delayed; not investment advice."
   }
 ]
