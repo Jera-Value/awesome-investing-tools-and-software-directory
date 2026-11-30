@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -26,7 +26,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
-| [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
+| [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 42 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
@@ -213,6 +213,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Portfolio Visualizer](https://www.portfoliovisualizer.com) — Portfolio Visualizer is a web-based portfolio analysis suite for backtesting portfolios, testing asset allocations, running Monte Carlo simulations, optimizing allocations, analyzing factors, checking correlations, and… ([research profile](https://www.findmymoat.com/tools/portfolio-visualizer?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=portfolio-visualizer))
 - [PortfoliosLab](https://portfolioslab.com) — PortfoliosLab is a web-based portfolio analytics platform for backtesting, optimization, risk metrics, correlations, screeners, and AI-assisted portfolio workflows. It is useful for comparing stocks, ETFs, funds,… ([research profile](https://www.findmymoat.com/tools/portfolioslab?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=portfolioslab))
 - [Portseido](https://www.portseido.com) — Portseido is a global investment portfolio tracker for self-directed investors who want transaction-based performance, dividend tracking, allocation views, risk metrics, benchmarking, lot analysis, multi-currency… ([research profile](https://www.findmymoat.com/tools/portseido?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=portseido))
+- [Position Tracker](https://positiontracker.trading) — Read-only stock & options portfolio tracker (Plaid/SnapTrade) with concentration guardrails, AI briefings, free SEC EDGAR & Congress hubs, and wash-sale checker. Options ~15m delayed; not investment advice.
 - [Qfinr](https://www.qfinr.com) — Qfinr is a subscription portfolio analytics platform for investors who want multi-asset tracking, risk views, stress testing, and idea discovery without relying on live broker sync. Its public positioning is strongest… ([research profile](https://www.findmymoat.com/tools/qfinr?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=qfinr))
 - [Quicken (Simplifi & Classic)](https://www.quicken.com) — Quicken is personal finance software with investment tracking layered into household budgeting, tax, retirement, and account-aggregation workflows. Simplifi is the web and mobile path for real-time portfolio tracking,… ([research profile](https://www.findmymoat.com/tools/quicken-simplifi-classic?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=quicken-simplifi-classic))
 - [rotki](https://rotki.com/) — rotki is a privacy-focused portfolio tracker and accounting tool that runs on the user's own machine. It combines exchange and blockchain activity, decodes on-chain events, tracks balances and history, and produces… ([research profile](https://www.findmymoat.com/tools/rotki?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=rotki))
