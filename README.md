@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -25,7 +25,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
-| [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
+| [💹 Trading and Brokerage](#-trading-and-brokerage) | 46 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
@@ -178,6 +178,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [SMARTBROKER+](https://www.smartbrokerplus.de) — SMARTBROKER+ combines a German self-directed securities account with broad exchange access and low-cost gettex execution. Custody is free, eligible gettex orders from €500 can cost €0, and eligible savings-plan… ([research profile](https://www.findmymoat.com/tools/smartbroker?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=smartbroker))
 - [SoFi Invest](https://www.sofi.com/invest/) — SoFi Self-Directed Invest combines a beginner-friendly brokerage with stocks, ETFs, options, mutual funds, selected alternative funds, and more than 4,000 fractional securities. Standard online commissions are $0,… ([research profile](https://www.findmymoat.com/tools/sofi-invest?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=sofi-invest))
 - [Stake](https://hellostake.com/au) — Stake gives eligible Australian residents direct CHESS-sponsored ASX trading and a separate DriveWealth U.S. account. Brokerage is A$3 or US$3 up to 30,000, U.S. fractions start at US$10, and ordinary cash earns no… ([research profile](https://www.findmymoat.com/tools/stake?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=stake))
+- [TacTic500](https://tactic500.com) — Free daily S&P 500 stock-picking game: pick 5-10 stocks, call Buy or Sell before the opening bell, and see each call graded from open to close.
 - [TD Direct Investing](https://www.td.com/ca/en/investing/direct-investing) — TD Direct Investing is a Canadian self-directed brokerage for stocks, ETFs, options, mutual funds and fixed income. Standard whole-share stock trades cost $9.99, eligible partial shares cost $1.99, and selected ETFs… ([research profile](https://www.findmymoat.com/tools/td-direct-investing?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=td-direct-investing))
 - [Trading 212](https://www.trading212.com) — Trading 212 is an app-first multi-entity broker for direct stock and ETF investing, fractional orders, recurring Pies, and—in the UK—Stocks and Shares ISA and SIPP wrappers. It also offers a separate CFD product.… ([research profile](https://www.findmymoat.com/tools/trading-212?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=trading-212))
 - [Vanguard Brokerage](https://investor.vanguard.com) — Vanguard Brokerage is built for U.S. long-term and retirement investors who want Vanguard funds alongside stocks, ETFs, options, bonds, and third-party funds. Online stock and ETF commissions are $0, and Vanguard ETF… ([research profile](https://www.findmymoat.com/tools/vanguard-brokerage?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=vanguard-brokerage))

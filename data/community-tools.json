@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "TacTic500",
+    "url": "https://tactic500.com",
+    "categories": [
+      "Paper Trading",
+      "Education"
+    ],
+    "summary": "Free daily S&P 500 stock-picking game: pick 5-10 stocks, call Buy or Sell before the opening bell, and see each call graded from open to close."
   }
 ]
