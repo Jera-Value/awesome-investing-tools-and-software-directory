@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -408,6 +408,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 ### 📡 Market Data, News and Alerts
 
+- [Adanos Market Sentiment API](https://adanos.org/) — Stock sentiment data from Reddit, X, news, and Polymarket for investment research and dashboards. Commercial API with a free non-commercial plan.
 - [AlphaSense](https://www.alpha-sense.com) — AlphaSense is an enterprise market-intelligence and AI search platform for institutional research, corporate strategy, consulting, investor relations, and buy-side teams that need cited search across broker research,… ([research profile](https://www.findmymoat.com/tools/alphasense?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=alphasense))
 - [Bank of England](https://www.bankofengland.co.uk) — The Bank of England website is the official free source for UK monetary policy decisions, Bank Rate context, MPC calendars and minutes, Monetary Policy Reports, statistics, exchange-rate and interest-rate series, and UK… ([research profile](https://www.findmymoat.com/tools/bank-of-england?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bank-of-england))
 - [Bank of Japan (BOJ)](https://www.boj.or.jp/en/index.htm) — The Bank of Japan website is the official free source for Japanese monetary policy releases, meeting schedules, BOJ statistics, release calendars, time-series downloads, charts, and API access. It is strongest for… ([research profile](https://www.findmymoat.com/tools/bank-of-japan-boj?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bank-of-japan-boj))

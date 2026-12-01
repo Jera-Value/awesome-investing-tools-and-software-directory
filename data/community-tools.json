@@ -1,5 +1,13 @@
 [
   {
+    "name": "Adanos Market Sentiment API",
+    "url": "https://adanos.org/",
+    "categories": [
+      "Market Sentiment"
+    ],
+    "summary": "Stock sentiment data from Reddit, X, news, and Polymarket for investment research and dashboards. Commercial API with a free non-commercial plan."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
