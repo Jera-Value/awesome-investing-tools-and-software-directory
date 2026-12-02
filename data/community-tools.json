@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Strata",
+    "url": "https://stratatester.com/?src=jera",
+    "categories": [
+      "Backtesting",
+      "Risk Metrics",
+      "Monte Carlo"
+    ],
+    "summary": "Free web tool that audits MetaTrader 5 reports, trading-signal histories and expert advisors: an A-F grade with flags for grid, martingale and held losers, tests on real broker bid/ask ticks with Monte Carlo, and the chance to pass prop-firm challenges."
   }
 ]
