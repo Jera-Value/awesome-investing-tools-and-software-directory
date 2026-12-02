@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "CostSegSheet",
+    "url": "https://costseg.hanzilla.co",
+    "categories": [
+      "Downloadable Tax Reports"
+    ],
+    "summary": "Browser-local IRS real estate cost segregation calculator supporting 8 ATG property presets, Pub. 946 MACRS schedules, bonus depreciation sensitivity, Form 3115 Section 481(a) catch-up modeling, and Form 4562 tie-outs with zero server uploads (companion MIT CLI available)."
   }
 ]

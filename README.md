@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -24,7 +24,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🧺 ETFs and Funds](#-etfs-and-funds) | 8 |
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
-| [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
+| [🛡️ Compliance and Tax](#-compliance-and-tax) | 8 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
@@ -124,6 +124,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 ### 🛡 Compliance and Tax
 
+- [CostSegSheet](https://costseg.hanzilla.co) — Browser-local IRS real estate cost segregation calculator supporting 8 ATG property presets, Pub. 946 MACRS schedules, bonus depreciation sensitivity, Form 3115 Section 481(a) catch-up modeling, and Form 4562 tie-outs…
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/week0020.aspx) — EDINET is Japan's official electronic corporate-disclosure system. It supports issuer, security, fund, stock-code, document-type, keyword, and date searches, with source filings, XBRL resources, taxonomy files, and an… ([research profile](https://www.findmymoat.com/tools/edinet?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=edinet))
 - [Find and update company information (Companies House)](https://find-and-update.company-information.service.gov.uk) — Companies House Find and update company information is the official free UK company register for searching companies, filings, officers, ownership-control records, and document images. It supports UK due diligence,… ([research profile](https://www.findmymoat.com/tools/find-and-update-company-information-companies-house?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=find-and-update-company-information-companies-house))
 - [Ideagen Audit Analytics](https://www.auditanalytics.com) — Ideagen Audit Analytics is a specialist audit, accounting, regulatory, and disclosure-risk data platform for investors, academics, and enterprise research teams. It is useful when standard fundamentals are not enough… ([research profile](https://www.findmymoat.com/tools/ideagen-audit-analytics?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=ideagen-audit-analytics))
