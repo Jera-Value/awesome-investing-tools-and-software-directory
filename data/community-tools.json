@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Stooocks",
+    "url": "https://stooocks.com",
+    "categories": [
+      "Education",
+      "Stock Handbook"
+    ],
+    "summary": "Plain-English explainer: type a ticker or company name to see what the company sells, who pays it and how it makes money, with a revenue-source chart. Covers public and private companies and nonprofits; made for beginners, not a price forecast or trading tool."
   }
 ]
