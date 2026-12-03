@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -32,7 +32,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
 | [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
-| [📊 Research and Valuation](#-research-and-valuation) | 40 |
+| [📊 Research and Valuation](#-research-and-valuation) | 41 |
 
 ---
 
@@ -482,6 +482,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Semrush](https://www.semrush.com) — Semrush is an SEO, marketing intelligence, website traffic analytics, and AI search visibility platform that investors can use as alternative data for search-dependent companies, publishers, agencies, ecommerce, SaaS,… ([research profile](https://www.findmymoat.com/tools/semrush?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=semrush))
 - [Sensor Tower](https://sensortower.com) — Sensor Tower is a sales-led mobile app, advertising, gaming, web, and audience intelligence platform for analysts who use app downloads, usage, revenue estimates, ad creatives, audience behavior, and web/app trends as… ([research profile](https://www.findmymoat.com/tools/sensor-tower?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=sensor-tower))
 - [Similarweb](https://www.similarweb.com) — Similarweb is a digital intelligence and website traffic analytics platform for researching web traffic, app usage, keywords, referrals, competitors, companies, technologies, and online market share. For investors, it… ([research profile](https://www.findmymoat.com/tools/similarweb?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=similarweb))
+- [Snapstock](https://snapstock.app) — Dividend safety scores for US stocks and ETFs, with payout ratios taken from company filings and the basis shown (earnings, free cash flow or FFO for REITs). Also compares ETFs and lists UCITS alternatives for investors…
 - [Social Blade](https://socialblade.com) — Social Blade is a social-channel analytics site and API for tracking public creator statistics across YouTube, TikTok, Twitch, Instagram, Facebook, and X/Twitter. It has large branded and YouTube analytics demand,… ([research profile](https://www.findmymoat.com/tools/social-blade?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=social-blade))
 - [StockInsights.ai](https://www.stockinsights.ai) — StockInsights.ai is an AI equity research assistant for filings, earnings calls, transcript summaries, 8-K categorization, SEC filing dashboards, watchlist alerts, APIs, and custom research workflows. It is useful for… ([research profile](https://www.findmymoat.com/tools/stockinsights-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=stockinsights-ai))
 - [Total Real Returns](https://totalrealreturns.com/) — Total Real Returns is a free web tool for charting real purchasing-power returns and nominal total returns with dividends reinvested. It is strongest for investors who want a fast visual answer to how stocks, ETFs,… ([research profile](https://www.findmymoat.com/tools/total-real-returns?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=total-real-returns))

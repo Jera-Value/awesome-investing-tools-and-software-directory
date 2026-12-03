@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Snapstock",
+    "url": "https://snapstock.app",
+    "categories": [
+      "Scores",
+      "Dividends",
+      "ETF Comparison",
+      "Dividend Tax / ADR Withholding"
+    ],
+    "summary": "Dividend safety scores for US stocks and ETFs, with payout ratios taken from company filings and the basis shown (earnings, free cash flow or FFO for REITs). Also compares ETFs and lists UCITS alternatives for investors in Europe; free tier available."
   }
 ]
