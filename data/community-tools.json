@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Stooocks",
+    "url": "https://stooocks.com",
+    "categories": [
+      "AI Research",
+      "Financials"
+    ],
+    "summary": "A free research tool for investors: type any stock ticker and it explains the business and how it makes money. No sign-up, no ads, completely free."
   }
 ]
