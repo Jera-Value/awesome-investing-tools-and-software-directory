@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -424,6 +424,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [EMMA](https://emma.msrb.org/) — EMMA is the official public transparency platform for the U.S. municipal-securities market. It brings together disseminated trade prices, offering documents, continuing disclosures, credit ratings, issuer information,… ([research profile](https://www.findmymoat.com/tools/emma?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=emma))
 - [European Central Bank (ECB) — Statistics & Data](https://www.ecb.europa.eu) — European Central Bank Statistics & Data is the official ECB source for euro-area statistics, policy rates, FX reference rates, yield curves, inflation, macro indicators, downloads, and SDMX API access. It is useful when… ([research profile](https://www.findmymoat.com/tools/european-central-bank-ecb-statistics-data?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=european-central-bank-ecb-statistics-data))
 - [FinancialJuice](https://www.financialjuice.com/) — FinancialJuice is a live market news and squawk service for traders who need fast audio headlines, real-time text updates, macro calendar context, and market-moving event alerts across equities, rates, FX, commodities,… ([research profile](https://www.findmymoat.com/tools/financialjuice?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=financialjuice))
+- [FinHot](https://finhot.wangdada8208.xyz/en) — Bilingual Chinese/English service for monitoring market-moving financial news in China and globally, with hot lists, daily/weekly/monthly briefs, event timelines, RSS, read-only REST API, and MCP without an API key.
 - [FOIAsearch](https://www.foiasearch.com) — FOIAsearch is a free SEC FOIA log search and alert product for investors, journalists, short sellers, and investor-relations teams watching for regulatory or reporter attention around public companies. It is strongest… ([research profile](https://www.findmymoat.com/tools/foiasearch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=foiasearch))
 - [FRED (Federal Reserve Economic Data)](https://fred.stlouisfed.org) — FRED (Federal Reserve Economic Data) is the free macroeconomic time-series database from the Federal Reserve Bank of St. Louis, used by students, investors, analysts, quants, and product builders who need trusted… ([research profile](https://www.findmymoat.com/tools/fred-federal-reserve-economic-data?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=fred-federal-reserve-economic-data))
 - [FXMacroData](https://fxmacrodata.com/) — FXMacroData is a real-time macroeconomic and central-bank data API for FX traders, quants, developers, and analysts who need timestamped releases, rates, yields, calendars, COT data, FX spot data, dashboards, MCP tools,… ([research profile](https://www.findmymoat.com/tools/fxmacrodata?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=fxmacrodata))

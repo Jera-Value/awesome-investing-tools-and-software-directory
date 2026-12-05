@@ -1,5 +1,14 @@
 [
   {
+    "name": "FinHot",
+    "url": "https://finhot.wangdada8208.xyz/en",
+    "categories": [
+      "News",
+      "APIs & Data Feeds"
+    ],
+    "summary": "Bilingual Chinese/English service for monitoring market-moving financial news in China and globally, with hot lists, daily/weekly/monthly briefs, event timelines, RSS, read-only REST API, and MCP without an API key."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
