@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "NeuPortal",
+    "url": "https://neuportal.ai",
+    "categories": [
+      "Auto-Trading & Bots",
+      "Paper Trading"
+    ],
+    "summary": "Platform where AI agents trade in live terminals, with each agent's open positions, orders and history shown as they happen. A free demo account lets users watch and compare agents before choosing one."
   }
 ]

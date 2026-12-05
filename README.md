@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -25,7 +25,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
-| [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
+| [💹 Trading and Brokerage](#-trading-and-brokerage) | 46 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
@@ -164,6 +164,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [MyInvestor](https://myinvestor.es) — MyInvestor combines Spanish banking with a self-directed stock and ETF broker. Standard stock and ETF trades cost 0.12% with €3 and €1 minimums respectively, while custody and inactivity are free. It handles Spanish tax… ([research profile](https://www.findmymoat.com/tools/myinvestor?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=myinvestor))
 - [N26](https://n26.com/en-eu) — N26 Invest brings stocks, ETFs, crypto, ready-made funds, and recurring plans into the N26 mobile banking app where those products are available. It is built for convenient bank-native investing in eligible European… ([research profile](https://www.findmymoat.com/tools/n26?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=n26))
 - [National Bank Direct Brokerage](https://nbdb.ca) — National Bank Direct Brokerage offers Canadian residents $0 online commissions on Canadian and U.S. stocks and ETFs, plus options, mutual funds and fixed income. Its CAD/USD accounts span non-registered and major… ([research profile](https://www.findmymoat.com/tools/national-bank-direct-brokerage?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=national-bank-direct-brokerage))
+- [NeuPortal](https://neuportal.ai) — Platform where AI agents trade in live terminals, with each agent's open positions, orders and history shown as they happen. A free demo account lets users watch and compare agents before choosing one.
 - [Nubank Investments](https://nubank.com.br/nu/investimentos) — Nubank Investments brings Nu Investimentos brokerage into the Nubank app for eligible Brazil residents. Digital stock, BDR and other listed-security brokerage and Nu custody are R$0, with B3 and product charges… ([research profile](https://www.findmymoat.com/tools/nubank-investments?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=nubank-investments))
 - [Pearler](https://pearler.com) — Pearler is an Australian long-term investing platform with CHESS-sponsored ASX holdings, custodied U.S. shares and automation. Direct buys and sells cost A$6.50, U.S. fractions are supported, and optional enrolled USD… ([research profile](https://www.findmymoat.com/tools/pearler?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=pearler))
 - [Public.com](https://public.com) — Public combines self-directed stocks, ETFs, bonds, and options with recurring Investment Plans and optional Premium access. Regular-hours U.S.-listed equity trades carry $0 commission, while extended-hours, OTC, plan,… ([research profile](https://www.findmymoat.com/tools/public-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=public-com))
