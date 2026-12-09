@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "RetireStudio",
+    "url": "https://retirestudio.app/fire-planner/",
+    "categories": [
+      "Retirement Calculator",
+      "Monte Carlo",
+      "Scenario & Stress Tests",
+      "Risk Metrics"
+    ],
+    "summary": "Interactive retirement and FIRE planning simulator modeling lifetime cash flows, Monte Carlo survival cones, historical crash stress tests, portfolio risk metrics (95% VaR, Beta, Sharpe), and local tax, pension, and healthcare presets across 78 countries."
   }
 ]
