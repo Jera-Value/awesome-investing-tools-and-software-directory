@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Unhidea",
+    "url": "https://unhidea.com/en/",
+    "categories": [
+      "AI Research",
+      "Analyst Ratings & Price Targets",
+      "Analyst Forecasts"
+    ],
+    "summary": "Structured global investment research, sell-side broker briefs, interviews, and daily market recaps with clear source attribution, dates, and target-price reasoning, plus a remote Wall Street Research MCP server (https://unhidea.com/en/mcp)."
   }
 ]
