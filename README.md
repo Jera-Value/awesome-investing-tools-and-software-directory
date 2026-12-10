@@ -405,6 +405,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 [Back to contents](#contents)
 
 ---
+- [BAH Calculators](https://bahcalculators.com/) - Free Basic Allowance for Housing (BAH) calculator by ZIP code, pay grade, and dependency status for U.S. military housing budgeting.
 
 ### 📡 Market Data, News and Alerts
 
