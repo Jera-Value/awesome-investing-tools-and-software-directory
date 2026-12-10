@@ -8,5 +8,17 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "TickerTerminal",
+    "url": "https://tickerterminal.com/",
+    "categories": [
+      "Screeners",
+      "Backtesting",
+      "Analyst Ratings & Price Targets",
+      "Dividends",
+      "US Government Trades"
+    ],
+    "summary": "Free browser-based stock terminal with a screener and market heat map, a strategy backtester, Wall Street analyst track records against the S&P 500, Congress stock trades and dividend history. Most tools work without an account."
   }
 ]
