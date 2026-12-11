@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Replicly",
+    "url": "https://www.replicly.com",
+    "categories": [
+      "Valuation Models",
+      "Screeners"
+    ],
+    "summary": "Runs Buffett's and Graham's tests on over 6,000 US-listed companies. Figures are computed in code from SEC XBRL filings, and each claim quotes the filing. Research, not financial advice."
   }
 ]
