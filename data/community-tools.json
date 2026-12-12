@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Rajat Finance",
+    "url": "https://www.sphpnp.com/",
+    "categories": [
+      "Screeners",
+      "IPO",
+      "Macro Data"
+    ],
+    "summary": "Free, open-source research site for Indian stocks with NSE/BSE stock pages, a screener, IPO tracking, F&O data, mutual funds and FII/DII flows, without a login. Source code is public on GitHub."
   }
 ]
