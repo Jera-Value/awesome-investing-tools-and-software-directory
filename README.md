@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -27,7 +27,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
-| [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
+| [🔎 Screening and Discovery](#-screening-and-discovery) | 96 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
@@ -288,6 +288,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Prospero.ai](https://www.prospero.ai) — Prospero.ai is a free mobile-first AI signal app for U.S. stocks and ETFs, with proprietary short-term and long-term signals, daily screens, stock picks, watchlists, notifications, and education. It is useful for… ([research profile](https://www.findmymoat.com/tools/prospero-ai?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=prospero-ai))
 - [QuantRocket](https://www.quantrocket.com) — QuantRocket is a Docker- and Jupyter-based quant research, backtesting, data, and live-trading platform for technical Python users. It is strongest when you want local infrastructure, Interactive Brokers integration,… ([research profile](https://www.findmymoat.com/tools/quantrocket?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=quantrocket))
 - [Quiver Quantitative](https://www.quiverquant.com) — Quiver Quantitative is an alternative-data platform for investors who want dashboards, screeners, alerts, backtests, and API access around political trading, insider activity, institutional holdings, lobbying,… ([research profile](https://www.findmymoat.com/tools/quiver-quantitative?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=quiver-quantitative))
+- [Rajat Finance](https://www.sphpnp.com/) — Free, open-source research site for Indian stocks with NSE/BSE stock pages, a screener, IPO tracking, F&O data, mutual funds and FII/DII flows, without a login. Source code is public on GitHub.
 - [Reflexivity](https://reflexivity.com) — Reflexivity is a sales-led institutional AI investment research platform for hedge funds, asset managers, and professional teams that need explainable outputs over trusted market, filing, transcript, portfolio, and… ([research profile](https://www.findmymoat.com/tools/reflexivity?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=reflexivity))
 - [Screener.in](https://www.screener.in) — Screener.in is an India-focused stock screener and fundamental-research platform for investors who want company pages, custom financial queries, watchlists, alerts, exports, filings, shareholding data, and Screener AI.… ([research profile](https://www.findmymoat.com/tools/screener-in?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=screener-in))
 - [SentiSense](https://sentisense.ai/about/) — SentiSense is a beta AI market-intelligence and data API platform for investors and developers who want stock data, sentiment, news clustering, social signals, institutional flows, insider trades, congressional trading… ([research profile](https://www.findmymoat.com/tools/sentisense?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=sentisense))
