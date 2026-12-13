@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "SBA Deal Check",
+    "url": "https://sbadealcheck.com/sba-acquisition-calculator",
+    "categories": [
+      "Scenario & Stress Tests"
+    ],
+    "summary": "SBA Deal Check helps buyers compare acquisition debt payments and cash flow with a seller note, a higher bank rate or lower earnings."
   }
 ]
