@@ -1,5 +1,16 @@
 [
   {
+    "name": "Breakaway",
+    "url": "https://getbreakaway.com",
+    "categories": [
+      "Screeners",
+      "Scores",
+      "Insider Data",
+      "US Government Trades"
+    ],
+    "summary": "Stock screener and stock research tool for US stocks and popular ETFs. Scores every stock with one Quality Score from its chart, SEC filings, news, and insider and Congress trades, with deep filters by company size, theme and industry. Freemium: free live scanner, Pro $19/mo or $149/yr."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
@@ -10,3 +21,26 @@
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
   }
 ]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
