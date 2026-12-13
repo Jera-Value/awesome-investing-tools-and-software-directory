@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -27,7 +27,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
-| [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
+| [🔎 Screening and Discovery](#-screening-and-discovery) | 96 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
@@ -245,6 +245,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [BankAnalysis](https://bankanalysis.ai) — BankAnalysis is a private-beta research platform built specifically for U.S. bank stocks, combining standardized bank financials, bank-specific metrics, SEC filings, earnings-call transcripts, screening, peer… ([research profile](https://www.findmymoat.com/tools/bankanalysis?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bankanalysis))
 - [Beanvest](https://beanvest.com) — Beanvest is a quality-investing research app for long-term investors who want opinionated stock reports, a proprietary Quality Score, component scores, fair value labels, and a compact quality-stock screener. It is… ([research profile](https://www.findmymoat.com/tools/beanvest?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=beanvest))
 - [Börsdata](https://borsdata.se/en) — Börsdata is a Nordic-first equity analytics, screening, and data platform for investors who want long-history fundamentals, thousands of ratios, strategy screens, ownership data, insider and short-selling context,… ([research profile](https://www.findmymoat.com/tools/b-rsdata?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=b-rsdata))
+- [Breakaway](https://getbreakaway.com) — Stock screener and stock research tool for US stocks and popular ETFs. Scores every stock with one Quality Score from its chart, SEC filings, news, and insider and Congress trades, with deep filters by company size,…
 - [Business Quant](https://businessquant.com) — Business Quant is a U.S. equities research, screening, KPI, and financial-data platform for investors who want fundamentals, operating metrics, segment data, analyst estimates, ratings, warnings, 13F ownership, insider… ([research profile](https://www.findmymoat.com/tools/business-quant?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=business-quant))
 - [BuySide Digest - Hedge Fund Letter Database](https://www.buysidedigest.com/hedge-fund-database/) — BuySide Digest - Hedge Fund Letter Database is a free research database for investors who want to search hedge-fund letters, manager commentary, tickers, themes, quarters, 13F context, and curated investment pitches. It… ([research profile](https://www.findmymoat.com/tools/buyside-digest-hedge-fund-letter-database?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=buyside-digest-hedge-fund-letter-database))
 - [CapEdge](https://capedge.com) — CapEdge is a free SEC filings, transcripts, IPO, ownership, ETF exposure, and short-interest research platform from Finsight for US equity-capital-markets work. It is strongest for investors who want a registered,… ([research profile](https://www.findmymoat.com/tools/capedge?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=capedge))
