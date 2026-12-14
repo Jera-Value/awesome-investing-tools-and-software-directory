@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -19,7 +19,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 | Section | Tools |
 | --- | ---: |
-| [🧾 Filings and Transcripts](#-filings-and-transcripts) | 6 |
+| [🧾 Filings and Transcripts](#-filings-and-transcripts) | 7 |
 | [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 28 |
 | [🧺 ETFs and Funds](#-etfs-and-funds) | 8 |
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
@@ -43,6 +43,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [FinancialReports.eu](https://financialfilings.com) — Financial Filings is a public-company filings database, filings API, and hosted MCP server for analysts, AI-agent builders, and data teams that need fast document ingestion, Markdown extraction, watchlist alerts,… ([research profile](https://www.findmymoat.com/tools/financialreports-eu?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=financialreports-eu))
 - [Fintool](https://fintool.com) — Fintool was an AI financial research platform for asking cited questions across SEC filings, earnings transcripts, financial data, screeners, watchlists, and research workflows. It is an acquired legacy product rather… ([research profile](https://www.findmymoat.com/tools/fintool?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=fintool))
 - [In Practise](https://inpractise.com) — In Practise is a qualitative investment research library built around executive interviews, transcripts, surveys, and company learning journeys for long-term fundamental investors. It is useful when you want… ([research profile](https://www.findmymoat.com/tools/in-practise?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=in-practise))
+- [Lician](https://lician.com) — Free US stock research site that transcribes earnings calls from each company's public webcast, with timestamped paragraphs, plus SEC filing diffs, FINRA short interest and a free API.
 - [Tegus](https://www.tegus.com) — Tegus is now part of AlphaSense, combining expert-call transcripts, custom expert interviews, financial models, company filings, benchmarking dashboards, Excel workflows, and AI synthesis for professional investment… ([research profile](https://www.findmymoat.com/tools/tegus?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=tegus))
 
 [Back to contents](#contents)

@@ -1,5 +1,16 @@
 [
   {
+    "name": "Lician",
+    "url": "https://lician.com",
+    "categories": [
+      "Transcripts",
+      "Diff View",
+      "Short Interest",
+      "APIs & Data Feeds"
+    ],
+    "summary": "Free US stock research site that transcribes earnings calls from each company's public webcast, with timestamped paragraphs, plus SEC filing diffs, FINRA short interest and a free API."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
