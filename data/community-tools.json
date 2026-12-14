@@ -10,13 +10,13 @@
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
   },
   {
-    "name": "Drug Patent Cliffs by Ghost Reports",
+    "name": "Drug Patent Expiration Tracker by Ghost Reports",
     "url": "https://cliffs.ghostreports.com?utm_source=awesome-investing",
     "categories": [
       "APIs & Data Feeds",
       "Patents / USPTO",
       "Alerts"
     ],
-    "summary": "Drug Patent Cliffs by Ghost Reports lists US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, and links application holders to SEC-listed tickers. Built from FDA Orange Book, Purple Book and Paragraph IV files, with source file dates and hashes. Free web pages; paid API, alerts and CSV datasets."
+    "summary": "Drug Patent Expiration Tracker by Ghost Reports lists US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, and links application holders to SEC-listed tickers. Built from FDA Orange Book, Purple Book and Paragraph IV files, with source file dates and hashes. Free web pages; paid API, alerts and CSV datasets."
   }
 ]
