@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -28,7 +28,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
-| [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
+| [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 38 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
 | [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
@@ -344,6 +344,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [BIS Data Portal](https://data.bis.org/) — BIS Data Portal is the official free statistics portal from the Bank for International Settlements for global macro-financial time series, exports, bulk downloads, release calendars, charts, tables, and SDMX API access.… ([research profile](https://www.findmymoat.com/tools/bis-data-portal?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bis-data-portal))
 - [CB Insights](https://www.cbinsights.com) — CB Insights is an enterprise market-intelligence platform for strategy, innovation, venture, corporate development, M&A, and investment teams researching private companies, public companies, investors, deals, markets,… ([research profile](https://www.findmymoat.com/tools/cb-insights?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=cb-insights))
 - [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) — CFPB Consumer Complaint Database is the official free U.S. regulatory dataset for consumer financial complaints about banks, lenders, credit bureaus, fintechs, debt collectors, mortgage servicers, cards, payments, and… ([research profile](https://www.findmymoat.com/tools/cfpb-consumer-complaint-database?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=cfpb-consumer-complaint-database))
+- [Creditable First Check Atlas](https://creditable.vc/first-check/lead-investors) — Compare which firms led, co-led or participated in publicly announced pre-seed and seed financings. Filter by stage, company location or sector, check the source announcements and export the results as CSV or JSON.
 - [Databento](https://databento.com/) — Databento supplies normalized live and historical exchange data through APIs, files, and client libraries. It is built for developers, quants, and trading firms that need tick data, full order books, bars, instrument… ([research profile](https://www.findmymoat.com/tools/databento?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=databento))
 - [ECB Data Portal](https://data.ecb.europa.eu) — ECB Data Portal is the official free European Central Bank source for ECB statistics, euro area macro data, interest rates, exchange rates, yield curves, downloads, charts, and SDMX API access. It is useful when you… ([research profile](https://www.findmymoat.com/tools/ecb-data-portal?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=ecb-data-portal))
 - [EIA Open Data](https://www.eia.gov/opendata/) — EIA Open Data is the U.S. government source for statistical and operational energy data. Analysts and developers can browse energy series or retrieve them through a free API, bulk files, and spreadsheet tools for macro,… ([research profile](https://www.findmymoat.com/tools/eia-open-data?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=eia-open-data))

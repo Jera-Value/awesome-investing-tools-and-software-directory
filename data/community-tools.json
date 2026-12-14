@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Creditable First Check Atlas",
+    "url": "https://creditable.vc/first-check/lead-investors",
+    "categories": [
+      "APIs & Data Feeds",
+      "Screeners"
+    ],
+    "summary": "Compare which firms led, co-led or participated in publicly announced pre-seed and seed financings. Filter by stage, company location or sector, check the source announcements and export the results as CSV or JSON."
   }
 ]
