@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Vestmin",
+    "url": "https://vestmin.com/portfolio",
+    "categories": [
+      "Portfolio",
+      "Risk Metrics",
+      "Performance Attribution",
+      "AI Chat"
+    ],
+    "summary": "Portfolio tracker that shows total return, CAGR, volatility, dividend income and performance attribution for your holdings, and computes a rebalancing target with a mean-variance optimizer. Also publishes free profile pages for listed companies with key figures, ISIN and sector."
   }
 ]
