@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -32,7 +32,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
 | [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
-| [📊 Research and Valuation](#-research-and-valuation) | 40 |
+| [📊 Research and Valuation](#-research-and-valuation) | 41 |
 
 ---
 
@@ -458,6 +458,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Asset Allocation Interactive (AAI)](https://interactive.researchaffiliates.com/asset-allocation) — Asset Allocation Interactive is Research Affiliates’ free capital-market-expectations and portfolio-construction tool for investors, advisors, and analysts comparing long-term expected returns across asset classes. It… ([research profile](https://www.findmymoat.com/tools/asset-allocation-interactive-aai?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=asset-allocation-interactive-aai))
 - [Barchart cmdtyView](https://www.barchart.com/solutions/software/cmdtyview/) — Barchart cmdtyView combines exchange-traded futures data, physical commodity pricing, charting, news, analytics, economic data, and connected commodity workflows. It is designed for commercial, agricultural, energy,… ([research profile](https://www.findmymoat.com/tools/barchart-cmdtyview?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=barchart-cmdtyview))
 - [Calcbench](https://www.calcbench.com) — Calcbench is a professional SEC filing, XBRL, financial statement, disclosure, and Excel research platform for analysts who need traceable as-filed numbers, standardized accounting metrics, footnotes, redlines, proxy… ([research profile](https://www.findmymoat.com/tools/calcbench?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=calcbench))
+- [Chief Index](https://chiefindex.com) — Primary-SEC-filing database tracking 9,062 active public companies, 5,756 sitting CEOs, and 37,912 sourced CEO tenures (2003 to 2026) with Form 8-K succession tracking, Item 402(v) pay-vs-performance, GAAP ROIC, Reverse…
 - [ConsumerAffairs](https://www.consumeraffairs.com) — ConsumerAffairs is a consumer-review and buyer-guide site that can help investors and operators read reputation, complaint, and product-experience signals around consumer-facing companies. It serves as qualitative… ([research profile](https://www.findmymoat.com/tools/consumeraffairs?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=consumeraffairs))
 - [Damodaran - Cost of Capital by Sector (US)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html) — Damodaran - Cost of Capital by Sector is a free NYU Stern industry WACC table for analysts who need a credible sector baseline for DCF models and cost-of-capital work. It provides beta, cost of equity, cost of debt,… ([research profile](https://www.findmymoat.com/tools/damodaran-cost-of-capital-by-sector-us?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=damodaran-cost-of-capital-by-sector-us))
 - [Damodaran Online (NYU Stern)](https://pages.stern.nyu.edu/~adamodar/) — Damodaran Online is Aswath Damodaran's free NYU Stern valuation resource for investors, students, and analysts who need downloadable datasets, valuation models, equity risk premiums, country risk premiums, betas,… ([research profile](https://www.findmymoat.com/tools/damodaran-online-nyu-stern?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=damodaran-online-nyu-stern))
