@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -20,7 +20,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | Section | Tools |
 | --- | ---: |
 | [🧾 Filings and Transcripts](#-filings-and-transcripts) | 6 |
-| [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 28 |
+| [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 29 |
 | [🧺 ETFs and Funds](#-etfs-and-funds) | 8 |
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
@@ -54,6 +54,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [AUM 13F](https://aum13f.com/) — AUM 13F is a due-diligence web app for researching asset managers, institutional holdings, private funds, real estate managers, and limited-partner relationships from public filing sources. It is strongest for analysts… ([research profile](https://www.findmymoat.com/tools/aum-13f?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=aum-13f))
 - [Capitol Trades](https://www.capitoltrades.com) — Capitol Trades is a free public web app from 2iQ Research for tracking U.S. politician trading disclosures under the STOCK Act. It is strongest for investors, journalists, and researchers who want to filter… ([research profile](https://www.findmymoat.com/tools/capitol-trades?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=capitol-trades))
 - [CEO Watcher](https://www.ceowatcher.com) — CEO Watcher is a U.S. insider-trading discovery and alert tool for investors who want Form 4 activity ranked by insiders’ historical forward returns. It is strongest for finding high-signal insider buys and sells,… ([research profile](https://www.findmymoat.com/tools/ceo-watcher?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=ceo-watcher))
+- [Chief Index](https://chiefindex.com) — Primary-SEC-filing database tracking 9,062 active public companies, 5,756 sitting CEOs, and 37,912 sourced CEO tenures (2003 to 2026) with Form 8-K succession tracking, Item 402(v) pay-vs-performance, GAAP ROIC, Reverse…
 - [Chittorgarh.com](https://www.chittorgarh.com) — Chittorgarh.com is a long-running Indian primary-market portal for retail investors following IPOs, FPOs, NCDs, bonds, broker reviews, subscription data, and grey-market premium snapshots. It is strongest for quick… ([research profile](https://www.findmymoat.com/tools/chittorgarh-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=chittorgarh-com))
 - [Dilution Tracker](https://dilutiontracker.com) — Dilution Tracker is a small-cap research tool for monitoring share-supply risk from shelves, ATMs, warrants, convertibles, S-1 offerings, reverse splits, and related filings. It is useful when dilution risk can make or… ([research profile](https://www.findmymoat.com/tools/dilution-tracker?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=dilution-tracker))
 - [Fintel](https://fintel.io) — Fintel is a market-signal research platform for investors who want short interest, off-exchange volume, institutional ownership, insider trades, ETF exposure, options sentiment, filings, screeners, dashboards, alerts,… ([research profile](https://www.findmymoat.com/tools/fintel?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=fintel))

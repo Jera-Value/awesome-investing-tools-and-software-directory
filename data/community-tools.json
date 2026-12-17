@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Chief Index",
+    "url": "https://chiefindex.com",
+    "categories": [
+      "Corporate Actions & Special Situations",
+      "Filing Sentiment"
+    ],
+    "summary": "Primary-SEC-filing database tracking 9,062 active public companies, 5,756 sitting CEOs, and 37,912 sourced CEO tenures (2003 to 2026) with Form 8-K succession tracking, Item 402(v) pay-vs-performance, GAAP ROIC, Reverse DCF models, and audited Say-vs-Do executive claim checks."
   }
 ]
