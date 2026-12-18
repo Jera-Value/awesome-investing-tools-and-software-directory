@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "AI 投研家园",
+    "url": "https://ai.researches.cn/",
+    "categories": [
+      "AI Research",
+      "Research Templates"
+    ],
+    "summary": "Chinese-language AI investment research workspace and Skill repository for looking up data, finding Skills, and building Skills, with 520+ in-house Skills (growing), 70+ datasets, and 10M+ indicators; the website is paired with a WeChat account of the same name."
   }
 ]

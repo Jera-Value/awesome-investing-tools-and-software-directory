@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -32,7 +32,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
 | [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
-| [📊 Research and Valuation](#-research-and-valuation) | 40 |
+| [📊 Research and Valuation](#-research-and-valuation) | 41 |
 
 ---
 
@@ -453,6 +453,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 - [13F Insight](https://13finsight.com) — 13F Insight is an SEC-filings intelligence platform for investors who want to track institutional 13F holdings, Form 4 insider trades, 13D/G ownership, watchlists, smart-money alerts, and AI answers grounded in filing… ([research profile](https://www.findmymoat.com/tools/13f-insight?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=13f-insight))
 - [Ahrefs](https://ahrefs.com) — Ahrefs is an SEO and marketing intelligence platform that investors can use as alternative data for digital businesses, marketplaces, publishers, SaaS companies, and consumer brands where search visibility and web… ([research profile](https://www.findmymoat.com/tools/ahrefs?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=ahrefs))
+- [AI 投研家园](https://ai.researches.cn/) — Chinese-language AI investment research workspace and Skill repository for looking up data, finding Skills, and building Skills, with 520+ in-house Skills (growing), 70+ datasets, and 10M+ indicators; the website is…
 - [AlphaResearch](https://alpharesearch.io) — AlphaResearch is an AI-powered stock research platform for searching filings, transcripts, press releases, reports, notes, fundamentals, estimates, news, insider transactions, institutional ownership, and fund holdings.… ([research profile](https://www.findmymoat.com/tools/alpharesearch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=alpharesearch))
 - [AmiBroker](https://www.amibroker.com) — AmiBroker is a Windows desktop technical analysis and trading-system development platform for advanced traders and quants who want AFL scripting, charting, scanning, portfolio backtesting, optimization, Monte Carlo… ([research profile](https://www.findmymoat.com/tools/amibroker?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=amibroker))
 - [Asset Allocation Interactive (AAI)](https://interactive.researchaffiliates.com/asset-allocation) — Asset Allocation Interactive is Research Affiliates’ free capital-market-expectations and portfolio-construction tool for investors, advisors, and analysts comparing long-term expected returns across asset classes. It… ([research profile](https://www.findmymoat.com/tools/asset-allocation-interactive-aai?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=asset-allocation-interactive-aai))
