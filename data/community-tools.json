@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "CatalystCal",
+    "url": "https://catalystcal.com/",
+    "categories": [
+      "Calendar",
+      "Macro Data"
+    ],
+    "summary": "Free US economic and earnings calendar covering CPI release dates, FOMC, PPI and jobs reports; no account or card required."
   }
 ]

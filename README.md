@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -416,6 +416,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [BizToc](https://biztoc.com) — BizToc is a free business and finance news aggregator for investors who want a fast headline grid, real-time Wire feed, market snapshot, imagery view, search, RSS, mobile access, and a lightweight API route through… ([research profile](https://www.findmymoat.com/tools/biztoc?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=biztoc))
 - [Bloomberg (Europe)](https://www.bloomberg.com/europe) — Bloomberg Europe is the Bloomberg.com regional news hub and mobile-app experience for readers who want global business journalism, European market coverage, market snapshots, watchlists, alerts, Bloomberg TV and radio,… ([research profile](https://www.findmymoat.com/tools/bloomberg-europe?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bloomberg-europe))
 - [camelcamelcamel (UK)](https://uk.camelcamelcamel.com) — camelcamelcamel UK is a free Amazon price-tracking site for shoppers, ecommerce researchers, and consumer-products analysts who want Amazon UK price-history charts, price-drop alerts, wishlist imports, RSS,… ([research profile](https://www.findmymoat.com/tools/camelcamelcamel-uk?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=camelcamelcamel-uk))
+- [CatalystCal](https://catalystcal.com/) — Free US economic and earnings calendar covering CPI release dates, FOMC, PPI and jobs reports; no account or card required.
 - [CatalystWire](https://catalystwire.co) — CatalystWire is a UK-focused RNS catalyst scanner for event-driven investors who want real-time London Stock Exchange announcement monitoring, AI-powered semantic search, categorization, and instant alerts. It is… ([research profile](https://www.findmymoat.com/tools/catalystwire?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=catalystwire))
 - [Changeflow (Trackly)](https://changeflow.com) — Changeflow, formerly reached through Trackly, is an AI website-change intelligence platform for monitoring filings, regulator pages, IR pages, competitor pages, PDFs, feeds, and other online sources. It is useful for… ([research profile](https://www.findmymoat.com/tools/changeflow-trackly?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=changeflow-trackly))
 - [CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) — CME FedWatch is the widely used CME Group tool for tracking market-implied probabilities of Federal Reserve target-rate outcomes for upcoming FOMC meetings, derived from 30-Day Fed Funds futures. It is strongest for… ([research profile](https://www.findmymoat.com/tools/cme-fedwatch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=cme-fedwatch))
