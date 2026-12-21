@@ -1,5 +1,13 @@
 [
   {
+    "name": "Bitpont",
+    "url": "https://www.bitpont.com/developers/hyperliquid/",
+    "categories": [
+      "Crypto Derivatives"
+    ],
+    "summary": "Look up the venue, market ID and collateral for Hyperliquid perpetual contracts that share a ticker before comparing order books."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
