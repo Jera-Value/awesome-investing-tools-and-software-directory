@@ -8,5 +8,25 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "FinQuest Korea Stock MCP",
+    "url": "https://mcp.finquest.space/",
+    "categories": [
+      "APIs & Data Feeds",
+      "Financials",
+      "Valuation Models"
+    ],
+    "summary": "Free hosted MCP server for researching KOSPI and KOSDAQ companies from an AI assistant, with DART financial statements, the reasons companies give for earnings changes, disclosures and corporate bonds. No account or API key; results are in Korean."
+  },
+  {
+    "name": "FinQuest US Stock MCP",
+    "url": "https://github.com/finquest-kr/us-stock-mcp",
+    "categories": [
+      "APIs & Data Feeds",
+      "Financials",
+      "Valuation Models"
+    ],
+    "summary": "Free hosted MCP server for researching US stocks and ETFs from an AI assistant, with SEC financial statements, segment revenue, valuation history and ETF holdings, plus a command that works out the growth a share price implies. No account or API key; server results are in Korean."
   }
 ]
