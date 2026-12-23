@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -27,7 +27,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
-| [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
+| [🔎 Screening and Discovery](#-screening-and-discovery) | 96 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
@@ -319,6 +319,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Tijori Finance - Ideas Dashboard](https://www.tijorifinance.com/ideas-dashboard/) — Tijori Finance - Ideas Dashboard is an India-focused stock-idea and market-monitoring workspace built around curated event, fundamental, and operational-data signals. It can surface research leads quickly, but the… ([research profile](https://www.findmymoat.com/tools/tijori-finance-ideas-dashboard?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=tijori-finance-ideas-dashboard))
 - [TIKR](https://www.tikr.com) — TIKR is a browser-based global equity research terminal for investors who care about fundamentals, financial statements, analyst estimates, valuation work, transcripts, filings, and stock screening. It is strongest for… ([research profile](https://www.findmymoat.com/tools/tikr?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=tikr))
 - [TipRanks](https://www.tipranks.com) — TipRanks is an investment research platform built around analyst ratings, price targets, expert rankings, Smart Score, AI stock analysis, news sentiment, insider signals, hedge-fund activity, and portfolio tools. It is… ([research profile](https://www.findmymoat.com/tools/tipranks?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=tipranks))
+- [TraderSight](https://www.tradersight.com/) — End-of-day US stock and ETF screener for swing traders, using completed daily data to shortlist setups for chart review.
 - [Trendlyne](https://trendlyne.com) — Trendlyne is an India-first equity research and portfolio platform with screeners, DVM scores, analyst forecasts, alerts, backtests, transcripts, broker sync, and options tools. Global plans add U.S. market coverage,… ([research profile](https://www.findmymoat.com/tools/trendlyne?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=trendlyne))
 - [Tweenvest](https://www.tweenvest.com) — Tweenvest is a web-based stock research app with company dashboards, screeners, watchlists, portfolio tracking, transcripts, valuation tools, and AI-assisted analysis. It is positioned for retail investors, especially… ([research profile](https://www.findmymoat.com/tools/tweenvest?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=tweenvest))
 - [Uncle Stock](https://www.unclestock.com) — Uncle Stock is a global fundamental stock screener and screener-backtesting platform for DIY and value investors who want many financial metrics, guru-style screens, watchlists, historical backtests, CSV export, and… ([research profile](https://www.findmymoat.com/tools/uncle-stock?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=uncle-stock))
