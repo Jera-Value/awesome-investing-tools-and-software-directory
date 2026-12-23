@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "deepinthe.money",
+    "url": "https://deepinthe.money",
+    "categories": [
+      "Options",
+      "Data Visualizations",
+      "Sheets / Excel Add-ins"
+    ],
+    "summary": "deepinthe.money is a free web app for options traders who want to see what a contract or strategy was worth, day by day, from when it started trading up to now, with rolled positions drawn on one chart, and can put that chart in a Google Sheets cell with =IMAGE()."
   }
 ]
