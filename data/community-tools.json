@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "TraderSight",
+    "url": "https://www.tradersight.com/",
+    "categories": [
+      "Screeners"
+    ],
+    "summary": "End-of-day US stock and ETF screener for swing traders, using completed daily data to shortlist setups for chart review."
   }
 ]
