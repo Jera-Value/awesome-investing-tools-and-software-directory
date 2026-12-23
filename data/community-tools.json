@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Analogues Free Tools",
+    "url": "https://analogues.com/tools/monte-carlo-simulator/",
+    "categories": [
+      "Monte Carlo",
+      "Options",
+      "Options P&L",
+      "Macro Data"
+    ],
+    "summary": "Free, no-sign-up browser suite including a Monte Carlo drawdown and sequence-of-returns simulator, options payoff and strategy calculators (covered call, cash-secured put, iron condor, probability), Market Profile value area calculator, delayed SPY/SPX dealer gamma charts, CFTC COT tracker, and 2027 OPEX and US Treasury auction .ics calendars. Research and education only, not investment advice."
   }
 ]
