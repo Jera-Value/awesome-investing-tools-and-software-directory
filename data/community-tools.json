@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "BTCMox Seeded Risk of Ruin Simulator",
+    "url": "https://www.btcmox.com/seeded-risk-of-ruin-simulator/",
+    "categories": [
+      "Risk Metrics"
+    ],
+    "summary": "Simulate fixed-fraction trade sequences with a repeatable seed and compare how often drawdown crosses a chosen threshold under different cost and payoff assumptions."
   }
 ]

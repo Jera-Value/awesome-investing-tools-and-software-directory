@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -26,7 +26,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
-| [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
+| [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 42 |
 | [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
@@ -192,6 +192,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 - [Addepar](https://addepar.com) — Addepar is an enterprise wealth and investment management platform for RIAs, family offices, private banks, asset managers, and institutions that need multi-asset portfolio accounting, reporting, trading, client… ([research profile](https://www.findmymoat.com/tools/addepar?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=addepar))
 - [Bridgewater Associates](https://www.bridgewater.com) — Bridgewater Associates is a global macro investment manager whose public website is mainly useful as a free research and insights source, not as a self-serve investing product. It is strongest for readers studying… ([research profile](https://www.findmymoat.com/tools/bridgewater-associates?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=bridgewater-associates))
+- [BTCMox Seeded Risk of Ruin Simulator](https://www.btcmox.com/seeded-risk-of-ruin-simulator/) — Simulate fixed-fraction trade sequences with a repeatable seed and compare how often drawdown crosses a chosen threshold under different cost and payoff assumptions.
 - [Delta by eToro](https://delta.app/en) — Delta by eToro is a multi-asset portfolio tracker for stocks, ETFs, funds, crypto, NFTs, forex, commodities, indices, brokers, exchanges, and wallets. It is useful when you want one read-only portfolio view across… ([research profile](https://www.findmymoat.com/tools/delta-by-etoro?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=delta-by-etoro))
 - [Digrin](https://www.digrin.com/) — Digrin is a freemium web-based dividend portfolio tracker for dividend growth investors who want income calendars, portfolio statistics, tax estimates, DRIP handling, stock financials, and broker or CSV imports. It is… ([research profile](https://www.findmymoat.com/tools/digrin?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=digrin))
 - [Dividend Watch](https://dividend.watch) — Dividend Watch is a web-based dividend and portfolio tracker for long-term income investors who want dividend forecasts, calendars, DRIP tracking, safety scores, stock and ETF research, and broker sync in one place. It… ([research profile](https://www.findmymoat.com/tools/dividend-watch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=dividend-watch))
