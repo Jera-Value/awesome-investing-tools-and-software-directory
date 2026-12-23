@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Sidechair",
+    "url": "https://sidechair.trading/?ref=dir-awesome-investing",
+    "categories": [
+      "Backtesting",
+      "Options",
+      "Education"
+    ],
+    "summary": "Browser charting with bar replay, Pine Script backtests and after-close dealer gamma by options ticker. Free plan, paid plans add an AI strategy coach."
   }
 ]
