@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "GigaBTC",
+    "url": "https://gigabtc.app/gh",
+    "categories": [
+      "On-chain Analytics",
+      "Quant",
+      "Valuation Models"
+    ],
+    "summary": "GigaBTC is a free, open-source (MIT) walk-forward structural and non-parametric quantile model for long-horizon Bitcoin (BTC/USD) valuation and price forecasting, with probabilistic 80% forecast corridors and a published out-of-sample walk-forward benchmark."
   }
 ]
