@@ -8,5 +8,21 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "goldprices.dev",
+    "url": "https://goldprices.dev/",
+    "categories": [
+      "Macro Data"
+    ],
+    "summary": "goldprices.dev tracks the XAU/USD gold spot price with interactive 1M, 1Y, 5Y, and all-time charts, 50-day and 200-day moving averages, the Gold-to-Silver Ratio, and karat, weight, and coin melt calculators."
+  },
+  {
+    "name": "SilverPrices.app",
+    "url": "https://silverprices.app/",
+    "categories": [
+      "Macro Data"
+    ],
+    "summary": "SilverPrices.app tracks the XAG/USD silver spot price with interactive 1M, 1Y, 5Y, and all-time charts, the Gold-to-Silver Ratio, and purity melt, weight, and coin calculators."
   }
 ]
