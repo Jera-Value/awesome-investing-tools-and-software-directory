@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Nyria",
+    "url": "https://nyria.io",
+    "categories": [
+      "Auto-Trading & Bots",
+      "Webhooks"
+    ],
+    "summary": "Turns TradingView, Discord, Telegram, TrendSpider, webhook and AI agent alerts into orders at your own broker. Free paper trading."
   }
 ]
