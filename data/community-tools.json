@@ -8,5 +8,20 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Returnolio",
+    "url": "https://returnolio.com",
+    "categories": [
+      "Screeners",
+      "Scores",
+      "Stock Comparison",
+      "Insider Data",
+      "US Government Trades",
+      "Portfolio",
+      "Watchlist",
+      "Calendar"
+    ],
+    "summary": "Returnolio scores ~1000 companies from 0 to 100 and shows every input behind the score. It helps long-term investors check quality, economic profit, value and momentum, compare companies, and follow dated insider and US House trades."
   }
 ]
