@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Mooncatcher Wire",
+    "url": "https://www.mooncatcherwire.com/",
+    "categories": [
+      "News"
+    ],
+    "summary": "Mooncatcher Wire is a free crypto news wire that ranks stories by AI market-impact score and adds search, topic pages and a daily AI digest for investors and traders."
   }
 ]
