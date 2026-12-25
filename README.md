@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -432,6 +432,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [InsideArbitrage](https://www.insidearbitrage.com) — InsideArbitrage is a paid event-driven investing research platform for merger arbitrage, insider transactions, spinoffs, buybacks, CVRs, tender offers, activist campaigns, and other special situations. It combines… ([research profile](https://www.findmymoat.com/tools/insidearbitrage?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=insidearbitrage))
 - [MarketScreener](https://www.marketscreener.com/) — MarketScreener is a broad global market news and stock research portal with quotes, watchlists, screeners, charts, calendars, analyst data, company financials, transcripts, ESG ratings, insider data, newsletters, and… ([research profile](https://www.findmymoat.com/tools/marketscreener?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=marketscreener))
 - [MarketWatch](https://www.marketwatch.com) — MarketWatch is a Dow Jones financial-news and consumer market-data portal for stock market news, quote pages, watchlists, screeners, calendars, BigCharts, options chains, fund research, rates, newsletters, and paper… ([research profile](https://www.findmymoat.com/tools/marketwatch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=marketwatch))
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) — Mooncatcher Wire is a free crypto news wire that ranks stories by AI market-impact score and adds search, topic pages and a daily AI digest for investors and traders.
 - [MSN Money](https://www.msn.com/en-us/money) — MSN Money is a free, ad-supported Microsoft finance portal for market news, stock quotes, watchlists, company pages, earnings calendars, funds, and basic personal-finance tools. It is built for casual monitoring and… ([research profile](https://www.findmymoat.com/tools/msn-money?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=msn-money))
 - [Oilprice.com](https://oilprice.com) — Oilprice.com is an energy-market news and data hub for oil prices, crude blends, rig counts, commodity context, and energy-sector analysis. It is useful for macro and commodity monitoring, while premium access is… ([research profile](https://www.findmymoat.com/tools/oilprice-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=oilprice-com))
 - [Reuters](https://www.reuters.com) — Reuters is a global news source with dedicated Markets coverage, company pages, delayed quote data, newsletters, mobile alerts, watchlists, and LSEG-sourced financials and key metrics. It is best for trusted news flow… ([research profile](https://www.findmymoat.com/tools/reuters?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=reuters))
