@@ -8,5 +8,21 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "QuantLabs",
+    "url": "https://quantlabs.ca",
+    "categories": [
+      "Backtesting",
+      "Portfolio",
+      "Risk Metrics",
+      "Screeners",
+      "Stock Comparison",
+      "ETF Comparison",
+      "Institutional Ownership",
+      "Insider Data",
+      "Flags"
+    ],
+    "summary": "Stock and ETF research on point-in-time data: compare companies or funds, check a portfolio's risk, backtest rules without code, and follow 13F funds, insiders and SEC filing red flags. Free tier; Pro is optional."
   }
 ]
