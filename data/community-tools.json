@@ -1,5 +1,17 @@
 [
   {
+    "name": "DataPorium",
+    "url": "https://dataporium.tech",
+    "categories": [
+      "APIs & Data Feeds",
+      "Screeners",
+      "Short Interest",
+      "Insider Data",
+      "Macro Data"
+    ],
+    "summary": "Website, REST API and MCP server for US stock screening, financial statements, insider trades, short interest, layoffs, economic series and housing data. Most pages are free; the API and MCP need a $6 a month plan."
+  },
+  {
     "name": "Tracking Alpha",
     "url": "https://www.trackingalpha.app/en",
     "categories": [
