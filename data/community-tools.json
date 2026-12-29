@@ -8,5 +8,16 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "SecBot",
+    "url": "https://secbot.trade",
+    "categories": [
+      "Insider Data",
+      "Institutional Ownership",
+      "US Government Trades",
+      "Regulatory Filings Monitoring"
+    ],
+    "summary": "Tracks SEC filings, insider trades, 13F fund holdings, congressional trades and FDA dates for US stocks, on the web and as a read-only MCP server for AI assistants. Free account; paid plans for more."
   }
 ]

@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -20,7 +20,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | Section | Tools |
 | --- | ---: |
 | [🧾 Filings and Transcripts](#-filings-and-transcripts) | 6 |
-| [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 28 |
+| [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 29 |
 | [🧺 ETFs and Funds](#-etfs-and-funds) | 8 |
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
 | [⚙️ Options and Derivatives](#-options-and-derivatives) | 7 |
@@ -71,6 +71,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [ORTEX](https://public.ortex.com) — ORTEX is a market-data and analytics platform best known for short interest, securities lending, options flow, and trading-signal context. It fits active investors, analysts, and data teams that need more than a basic… ([research profile](https://www.findmymoat.com/tools/ortex?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=ortex))
 - [PwC - IPO Watch EMEA (all editions)](https://www.pwc.co.uk/services/audit/insights/ipo-watch-emea/all-editions.html) — PwC IPO Watch EMEA is a free quarterly publication that summarizes IPO volume, proceeds, sectors, countries, exchanges, top deals, and market commentary across EMEA principal stock markets. It is useful for regional IPO… ([research profile](https://www.findmymoat.com/tools/pwc-ipo-watch-emea-all-editions?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=pwc-ipo-watch-emea-all-editions))
 - [RetailRoadshow](https://www.retailroadshow.com) — RetailRoadshow is a NetRoadshow-operated portal for viewing SEC-compliant electronic roadshow videos and prospectus materials for registered public offerings, primarily IPOs. It is useful for hearing issuer management… ([research profile](https://www.findmymoat.com/tools/retailroadshow?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=retailroadshow))
+- [SecBot](https://secbot.trade) — Tracks SEC filings, insider trades, 13F fund holdings, congressional trades and FDA dates for US stocks, on the web and as a read-only MCP server for AI assistants. Free account; paid plans for more.
 - [SecForm4.Com](https://www.secform4.com) — SecForm4.com is a U.S. insider trading and ownership monitoring site for Form 4, Forms 3 and 5, 13D/13G, and 13F filings from EDGAR. It fits users searching for SecForm4, insider trading trackers, Form 4 activity, and… ([research profile](https://www.findmymoat.com/tools/secform4-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=secform4-com))
 - [Short Interest - FMM](https://findmymoat.com/short-interest) — Short Interest - FMM is Find My Moat’s free high-short-interest stock tracker for users who want a quick searchable list of U.S. stocks with short interest above 20%. It is strongest for first-pass short-interest and… ([research profile](https://www.findmymoat.com/tools/short-interest-fmm?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=short-interest-fmm))
 - [Stockcircle](https://stockcircle.com/) — Stockcircle is a web app for following disclosed investor portfolios, guru transactions, insider trades, U.S. Congress trades, ETF holdings, valuation pages, screeners, alerts, and Pro-only AI earnings-call summaries.… ([research profile](https://www.findmymoat.com/tools/stockcircle?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=stockcircle))
