@@ -8,5 +8,14 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "RIC Forex Trading Calculators",
+    "url": "https://ricforex.com/en/calculators.html",
+    "categories": [
+      "Position Sizing",
+      "Risk Metrics"
+    ],
+    "summary": "Free browser calculators for Forex, gold, index and Bitcoin traders: position size from risk and stop loss, gain needed to recover a drawdown, and profit-share fee. No sign-up, 8 languages."
   }
 ]
