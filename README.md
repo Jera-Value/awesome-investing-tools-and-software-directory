@@ -399,6 +399,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 ### 🧮 Calculators
 
+- [401kCalc](https://401kcalc.net/) — 401kCalc is a free, browser-only 401(k) retirement calculator with 2026–2027 IRS contribution and catch-up limits, employer match caps, plan fees, and 4% rule income projections without sign-up.
 - [NerdWallet Compound Interest Calculator](https://www.nerdwallet.com/calculator/compound-interest-calculator) — NerdWallet Compound Interest Calculator is a free, no-login calculator for estimating how savings or investments may grow with compound interest. It is best for simple education and scenario planning, not portfolio… ([research profile](https://www.findmymoat.com/tools/nerdwallet-compound-interest-calculator?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=nerdwallet-compound-interest-calculator))
 - [ProjectionLab](https://projectionlab.com) — ProjectionLab is a web-based financial and retirement planning simulator for mapping income, spending, investments, major life events, financial independence, and estate outcomes over time. Users can compare what-if… ([research profile](https://www.findmymoat.com/tools/projectionlab?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=projectionlab))
 
