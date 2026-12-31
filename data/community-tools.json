@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Phaseline",
+    "url": "https://phaseline.bio",
+    "categories": [
+      "Calendar"
+    ],
+    "summary": "Phaseline is a sourced biotech catalyst tracker and PDUFA calendar for US-listed companies; every FDA decision date and trial readout links to its primary source, with a public history of date changes."
   }
 ]
