@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -32,7 +32,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
 | [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
-| [📊 Research and Valuation](#-research-and-valuation) | 40 |
+| [📊 Research and Valuation](#-research-and-valuation) | 41 |
 
 ---
 
@@ -474,6 +474,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [Multpl](https://www.multpl.com) — Multpl is a free reference site for long-run S&P 500 valuation, earnings, dividends, Treasury rates, real yields, CPI, inflation, GDP, population, and income charts. It is useful for quick macro and index-valuation… ([research profile](https://www.findmymoat.com/tools/multpl?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=multpl))
 - [Observatory of Economic Complexity (OEC)](https://oec.world/en) — The Observatory of Economic Complexity is a trade-data and economic-complexity platform for exploring countries, products, industries, exports, imports, rankings, and trade relationships through rich visualizations and… ([research profile](https://www.findmymoat.com/tools/observatory-of-economic-complexity-oec?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=observatory-of-economic-complexity-oec))
 - [okama](https://okama.io) — okama is a free open-source portfolio analytics toolkit with web widgets, a REST API, and a Python library for efficient frontiers, risk metrics, Monte Carlo simulations, cash-flow modeling, and historical market or… ([research profile](https://www.findmymoat.com/tools/okama?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=okama))
+- [OmniaChart](https://omniachart.com) — OmniaChart is a web charting tool for comparing assets across classes by market cap, including stocks, crypto, commodities, collectibles and private companies charted from their funding rounds to their listing. It helps…
 - [OptionCharts](https://optioncharts.io) — OptionCharts is a web-based options analytics workspace for visualizing strategy payoff, Greeks, implied-volatility skew, expected moves, gamma and delta exposure, contract history, and market-wide options trends. It is… ([research profile](https://www.findmymoat.com/tools/optioncharts?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=optioncharts))
 - [QuantConnect](https://www.quantconnect.com) — QuantConnect is an algorithmic trading platform built on the open-source LEAN engine, connecting research, backtesting, cloud deployment, broker integrations, and live trading. It is built for technical Python or C#… ([research profile](https://www.findmymoat.com/tools/quantconnect?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=quantconnect))
 - [Quartr](https://quartr.com) — Quartr is a qualitative public-market research platform for earnings calls, real-time transcripts, filings, reports, slide decks, analyst estimates, AI chat, and investor-relations data. The mobile app is useful for… ([research profile](https://www.findmymoat.com/tools/quartr?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=quartr))
