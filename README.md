@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -27,7 +27,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🛡️ Compliance and Tax](#-compliance-and-tax) | 7 |
 | [💹 Trading and Brokerage](#-trading-and-brokerage) | 45 |
 | [🧪 Portfolio, Risk and Backtesting](#-portfolio-risk-and-backtesting) | 41 |
-| [🔎 Screening and Discovery](#-screening-and-discovery) | 95 |
+| [🔎 Screening and Discovery](#-screening-and-discovery) | 96 |
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
@@ -253,6 +253,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [ChartMill](https://www.chartmill.com) — ChartMill is a browser-based stock screener, charting, ratings, alerts, and research platform for self-directed traders and investors screening U.S., Canadian, and European stocks and some ETFs. It is strongest for… ([research profile](https://www.findmymoat.com/tools/chartmill?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=chartmill))
 - [Danelfin](https://danelfin.com) — Danelfin is an AI stock and ETF scoring platform built around a 1-10 AI Score that estimates the probability of outperforming the market over the next three months. It serves as a ranking, screening, portfolio-alert,… ([research profile](https://www.findmymoat.com/tools/danelfin?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=danelfin))
 - [DATAROMA](https://www.dataroma.com) — DATAROMA is a free, focused tracker for superinvestor 13F portfolios, recent portfolio changes, and insider buying activity. It supports value-investing idea discovery and manager-following workflows, then verify… ([research profile](https://www.findmymoat.com/tools/dataroma?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=dataroma))
+- [DeltaScreener](https://deltascreener.com) — US stock screener for finding NYSE and NASDAQ companies by fundamental rules. Covers 4,800+ stocks and 100+ metrics; screening is free without an account, with a paid Pro plan for extra downloads and history.
 - [Dividend.com](https://www.dividend.com) — Dividend.com is a dividend research, screening, ratings, and watchlist site for income investors. It can be used to find dividend-paying stocks, ETFs, funds, REITs, MLPs, and preferreds, compare income ideas, and follow… ([research profile](https://www.findmymoat.com/tools/dividend-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=dividend-com))
 - [EPSMomentum](https://epsmomentum.com) — EPSMomentum is a U.S. stock and ETF analytics platform for earnings momentum, estimate revisions, PEAD drift, timing signals, scanners, AI analysis, and market dashboards. It is useful when earnings acceleration and… ([research profile](https://www.findmymoat.com/tools/epsmomentum?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=epsmomentum))
 - [Estimize](https://www.estimize.com) — Estimize is a crowdsourced earnings and macro-estimates platform for investors and data teams that want alternative expectations data before company reports and economic releases. It supports EPS, revenue, and macro… ([research profile](https://www.findmymoat.com/tools/estimize?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=estimize))

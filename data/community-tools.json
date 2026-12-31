@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "DeltaScreener",
+    "url": "https://deltascreener.com",
+    "categories": [
+      "Screeners"
+    ],
+    "summary": "US stock screener for finding NYSE and NASDAQ companies by fundamental rules. Covers 4,800+ stocks and 100+ metrics; screening is free without an account, with a paid Pro plan for extra downloads and history."
   }
 ]
