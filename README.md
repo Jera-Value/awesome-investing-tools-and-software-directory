@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -31,7 +31,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 | [🤖 Automation, Data and Integrations](#-automation-data-and-integrations) | 37 |
 | [🎓 Education and Community](#-education-and-community) | 8 |
 | [🧮 Calculators](#-calculators) | 2 |
-| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 36 |
+| [📡 Market Data, News and Alerts](#-market-data-news-and-alerts) | 37 |
 | [📊 Research and Valuation](#-research-and-valuation) | 40 |
 
 ---
@@ -434,6 +434,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 - [MarketWatch](https://www.marketwatch.com) — MarketWatch is a Dow Jones financial-news and consumer market-data portal for stock market news, quote pages, watchlists, screeners, calendars, BigCharts, options chains, fund research, rates, newsletters, and paper… ([research profile](https://www.findmymoat.com/tools/marketwatch?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=marketwatch))
 - [MSN Money](https://www.msn.com/en-us/money) — MSN Money is a free, ad-supported Microsoft finance portal for market news, stock quotes, watchlists, company pages, earnings calendars, funds, and basic personal-finance tools. It is built for casual monitoring and… ([research profile](https://www.findmymoat.com/tools/msn-money?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=msn-money))
 - [Oilprice.com](https://oilprice.com) — Oilprice.com is an energy-market news and data hub for oil prices, crude blends, rig counts, commodity context, and energy-sector analysis. It is useful for macro and commodity monitoring, while premium access is… ([research profile](https://www.findmymoat.com/tools/oilprice-com?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=oilprice-com))
+- [Phaseline](https://phaseline.bio) — Phaseline is a sourced biotech catalyst tracker and PDUFA calendar for US-listed companies; every FDA decision date and trial readout links to its primary source, with a public history of date changes.
 - [Reuters](https://www.reuters.com) — Reuters is a global news source with dedicated Markets coverage, company pages, delayed quote data, newsletters, mobile alerts, watchlists, and LSEG-sourced financials and key metrics. It is best for trusted news flow… ([research profile](https://www.findmymoat.com/tools/reuters?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=reuters))
 - [SEC.gov (EDGAR)](https://www.sec.gov) — SEC.gov EDGAR is the official free source for U.S. public-company filings, fund filings, insider forms, 13F reports, full-text filing search, RSS feeds, bulk archives, and no-key public JSON APIs. It is the baseline… ([research profile](https://www.findmymoat.com/tools/sec-gov-edgar?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=sec-gov-edgar))
 - [Seeking Alpha](https://seekingalpha.com) — Seeking Alpha is a stock research and investment news platform for investors who want market news, contributor analysis, Quant Ratings, analyst ratings, portfolio alerts, screeners, and earnings transcript research in… ([research profile](https://www.findmymoat.com/tools/seeking-alpha?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=seeking-alpha))
