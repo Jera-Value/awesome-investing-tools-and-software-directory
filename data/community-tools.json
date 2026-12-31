@@ -8,5 +8,18 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Eulerpool",
+    "url": "https://eulerpool.com/financial-data-api",
+    "categories": [
+      "APIs & Data Feeds",
+      "Financials",
+      "Macro Data",
+      "Insider Data",
+      "Institutional Ownership",
+      "Sheets / Excel Add-ins"
+    ],
+    "summary": "Eulerpool is a financial data API with 1,200+ REST endpoints for global equities and fundamentals, ETFs, insider trades, 13F filings, macro series from FRED, ECB, IMF, World Bank, OECD and BIS, crypto, FX, commodities and bonds. It offers SDKs for Python and JavaScript, an Excel add-in and a Google Sheets add-on, and a free key for testing with 10,000 requests a month."
   }
 ]
