@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "OmniaChart",
+    "url": "https://omniachart.com",
+    "categories": [
+      "Data Visualizations",
+      "Stock Comparison",
+      "IPO"
+    ],
+    "summary": "OmniaChart is a web charting tool for comparing assets across classes by market cap, including stocks, crypto, commodities, collectibles and private companies charted from their funding rounds to their listing. It helps investors see how one asset has moved against another; data is daily and there is a free plan."
   }
 ]
