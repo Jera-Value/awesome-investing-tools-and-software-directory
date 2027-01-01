@@ -1,4 +1,4 @@
-# 📈 362 Awesome Investing Tools & Software for Investors
+# 📈 363 Awesome Investing Tools & Software for Investors
 
 > A practical, editorially curated directory of investing research tools, datasets, brokers, APIs, calculators, and communities.
 
@@ -19,7 +19,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 
 | Section | Tools |
 | --- | ---: |
-| [🧾 Filings and Transcripts](#-filings-and-transcripts) | 6 |
+| [🧾 Filings and Transcripts](#-filings-and-transcripts) | 7 |
 | [👥 Ownership and Corporate Activity](#-ownership-and-corporate-activity) | 28 |
 | [🧺 ETFs and Funds](#-etfs-and-funds) | 8 |
 | [🔗 Crypto and On-chain](#-crypto-and-on-chain) | 2 |
@@ -39,6 +39,7 @@ Last refreshed **August 15, 2026** from the Find My Moat research catalog.
 ### 🧾 Filings and Transcripts
 
 - [Berkshire Hathaway Archive (Memorex)](https://berkshire.memorex.ai/) — Berkshire Hathaway Archive by Memorex is a free searchable document archive for Warren Buffett shareholder letters and Berkshire Hathaway annual meeting transcripts. It is strongest for value investors, students, and… ([research profile](https://www.findmymoat.com/tools/berkshire-hathaway-archive-memorex?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=berkshire-hathaway-archive-memorex))
+- [Chrade](https://chrade.com/) — Chrade is an AI research chat for investors that answers questions about US public companies with citations to the SEC filings behind each claim.
 - [Diffchecker](https://www.diffchecker.com) — Diffchecker is a document-comparison tool for text, Word files, PDFs, Excel files, images, folders, APIs, and desktop workflows. Use it in investing work when you need fast redlines for filings, research drafts, models,… ([research profile](https://www.findmymoat.com/tools/diffchecker?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=diffchecker))
 - [FinancialReports.eu](https://financialfilings.com) — Financial Filings is a public-company filings database, filings API, and hosted MCP server for analysts, AI-agent builders, and data teams that need fast document ingestion, Markdown extraction, watchlist alerts,… ([research profile](https://www.findmymoat.com/tools/financialreports-eu?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=financialreports-eu))
 - [Fintool](https://fintool.com) — Fintool was an AI financial research platform for asking cited questions across SEC filings, earnings transcripts, financial data, screeners, watchlists, and research workflows. It is an acquired legacy product rather… ([research profile](https://www.findmymoat.com/tools/fintool?utm_source=github&utm_medium=referral&utm_campaign=awesome_investing_tools&utm_content=fintool))

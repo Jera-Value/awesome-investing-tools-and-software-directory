@@ -8,5 +8,15 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "Chrade",
+    "url": "https://chrade.com/",
+    "categories": [
+      "Improved Filings",
+      "AI Research",
+      "AI Chat"
+    ],
+    "summary": "Chrade is an AI research chat for investors that answers questions about US public companies with citations to the SEC filings behind each claim."
   }
 ]
