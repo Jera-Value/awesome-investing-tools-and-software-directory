@@ -8,5 +8,13 @@
       "Calendar"
     ],
     "summary": "Pre-launch tool for discovering and following US cash merger-arbitrage deals, with sourced updates, deadlines and scenario calculations. Waitlist open."
+  },
+  {
+    "name": "The Tape Whisperer Tools",
+    "url": "https://tape-whisperer-tools.pages.dev/",
+    "categories": [
+      "Options"
+    ],
+    "summary": "Free browser-based calculators for options payoffs, implied volatility measures, and trading statistics, accompanied by an open-source formula reference."
   }
 ]
